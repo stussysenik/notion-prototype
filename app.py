@@ -54,6 +54,10 @@ input.blk__input--todo { font-size: 16px; }
   .sidebar { width: 200px; flex-basis: 200px; }
   .main { padding: 24px; }
 }
+@media (max-width: 820px) {
+  .sidebar { width: 200px; flex-basis: 200px; }
+  .main { padding: 24px; }
+}
 .blk__bullet-row { display: flex; gap: 8px; align-items: baseline; }
 """
 
